@@ -1,0 +1,8 @@
+
+Open Source Manifesto
+----------------------
+Date: Wed Mar 25 16:35:42 UTC 2026
+
+I believe in open source because it represents Freedom.
+I regularly use tools like Python which are freely available.
+In the future, I will build AI tools and share it with the community.
